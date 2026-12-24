@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ember">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkyFit Fitness | Build Your Stronger Self</title>
+<meta name="description" content="Gym with expert coaching, strength and conditioning programs, group classes, flexible membership and a free fitness assessment.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SkyFit Fitness | Build Your Stronger Self">
+<meta property="og:description" content="Expert coaching and serious equipment, for every starting point.">
+<meta property="og:image" content="assets/img/hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>try{var t=localStorage.getItem('skyTheme2');if(t)document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="6" r="4"/><path d="M16 12 29 23l-3 4-10-8-10 8-3-4z"/><path d="M16 22l8 6.5-2 3-6-4.5-6 4.5-2-3z"/></svg>SkyFit</a>
+  <nav class="pillnav" aria-label="Main"><a href="#programs">Programs</a><a href="#trainers">Trainers</a><a href="#membership">Membership</a><a href="#facilities">The gym</a><a href="#schedule">Schedule</a></nav>
+  <div class="nav-right">
+    <button class="square" id="themeBtn" aria-label="Choose colour theme" aria-expanded="false">◐</button>
+    <a class="join" href="#membership"><span>Join now</span></a>
+    <button class="square" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+  </div>
+  <nav class="menu" id="menu" aria-label="All sections">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programs</a><a href="#trainers">Trainers</a><a href="#membership">Membership</a><a href="#facilities">The gym</a><a href="#schedule">Schedule</a><a href="#bmi">BMI calculator</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="themes" id="themes" hidden></div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="home">
+  <div class="reel" id="reel" aria-hidden="true">
+    <video muted playsinline preload="auto" poster="assets/video/52088.jpg" src="assets/video/52088.mp4" class="on" autoplay></video>
+    <video muted playsinline preload="none" poster="assets/video/52097.jpg" src="assets/video/52097.mp4"></video>
+    <video muted playsinline preload="none" poster="assets/video/52111.jpg" src="assets/video/52111.mp4"></video>
+    <video muted playsinline preload="none" poster="assets/video/52089.jpg" src="assets/video/52089.mp4"></video>
+  </div>
+  <div class="wrap hero-copy">
+    <p class="kicker">Strength · Discipline · Transformation</p>
+    <h1><span class="line"><span>Build your</span></span><span class="line"><span><em>stronger</em> self</span></span></h1>
+    <div class="hero-row">
+      <p>Expert coaching and serious equipment. Walk in as you are, leave stronger than you came.</p>
+      <div class="actions"><button class="btn" data-ask="Free fitness assessment"><span>Book a free session</span></button><a class="btn ghost" href="#programs"><span>View programs</span></a></div>
+    </div>
+  </div>
+  <div class="reel-ctl"><div id="heroDots" role="group" aria-label="Choose video"></div><button id="pause" aria-pressed="false">Pause</button></div>
+  <div class="finder">
+    <div class="wrap">
+      <b id="goalLabel">What’s your goal?</b>
+      <div class="goals" role="group" aria-labelledby="goalLabel"><button type="button" aria-pressed="false">Lose weight</button><button type="button" aria-pressed="false">Build muscle</button><button type="button" aria-pressed="false">Get fitter</button><button type="button" aria-pressed="false">Move better</button></div>
+      <p class="answer" id="answer" role="status" hidden></p>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div id="ticker"></div></div>
+
+<section class="band" id="programs">
+  <div class="wrap bar-head">
+    <h2>Pick your <em>fight</em></h2>
+    <div class="pager"><button data-slide="-1" aria-label="Previous programs">←</button><span id="count" aria-live="polite"></span><button data-slide="1" aria-label="Next programs">→</button></div>
+    <div class="chips" id="programFilters" role="group" aria-label="Filter programs"></div>
+  </div>
+  <div class="slider" id="programGrid" tabindex="0" aria-label="Programs, scroll sideways"></div>
+</section>
+
+<section class="manifesto" id="about">
+  <div class="wrap">
+    <p class="big reveal">No shortcuts. No excuses. <em>Just the work</em>, coached properly, until you are stronger than last week.</p>
+    <div class="numbers reveal"><div><b data-count="1200" data-suffix="+">0</b><span>Members*</span></div><div><b data-count="18">0</b><span>Trainers*</span></div><div><b data-count="10">0</b><span>Years*</span></div><div><b data-count="450" data-suffix="+">0</b><span>Transformations*</span></div></div>
+    <p class="fine">*Sample figures</p>
+  </div>
+  <div class="split">
+    <article><img src="assets/img/squat.jpg" alt="Athlete with a loaded barbell" loading="lazy"><div><h3>Personal training</h3><p>One coach, one plan, built around your goal.</p><button class="more" data-plan="Personal Training">Start training →</button></div></article>
+    <article><img src="assets/img/group.jpg" alt="Group class on mats" loading="lazy"><div><h3>Group classes</h3><p>Strength, cardio, mobility and combat, scaled to you.</p><a class="more" href="#schedule">See classes →</a></div></article>
+  </div>
+</section>
+
+<section class="band dark" id="trainers">
+  <div class="wrap center-head reveal"><h2>Meet the <em>coaches</em></h2><p>Meet the team that keeps your technique sharp and your progress moving. <small>Sample profiles.</small></p></div>
+  <div class="team" id="trainerGrid"></div>
+</section>
+
+<section class="band tint" id="membership">
+  <div class="wrap center-head reveal"><h2>Choose your <em>membership</em></h2><p>Start with one month or commit to the year.</p></div>
+  <div class="wrap">
+    <div class="plans" id="planGrid"></div>
+    <p class="center-row"><button class="btn light-btn" id="morePlans"><span></span></button></p>
+    <details class="compare"><summary>Compare all memberships</summary><div class="table-scroll"><table id="compare"></table></div></details>
+  </div>
+</section>
+
+<section class="band" id="facilities">
+  <div class="wrap center-head reveal"><h2>The <em>floor</em></h2><p>Tap any photo to look closer.</p></div>
+  <div class="bento" id="bento"></div>
+</section>
+
+<section class="band paper" id="schedule">
+  <div class="wrap center-head reveal"><h2>This <em>week</em></h2><p>Sample timetable.</p></div>
+  <div class="wrap panel">
+    <div class="sched-head"><div class="chips" id="dayTabs" role="group" aria-label="Choose day"></div><label class="select">Category <select id="catSelect"></select></label></div>
+    <ul class="classes" id="classList" aria-live="polite"></ul>
+  </div>
+</section>
+
+<section class="band" id="bmi">
+  <div class="wrap bmi">
+    <form id="bmiForm" class="panel reveal" novalidate>
+      <h2>Check your <em>BMI</em></h2>
+      <div class="fields">
+        <label>Height (cm)<input name="height" type="number" min="90" max="250" inputmode="decimal" required></label>
+        <label>Weight (kg)<input name="weight" type="number" min="25" max="300" inputmode="decimal" required></label>
+        <label>Age (optional)<input name="age" type="number" min="2" max="110"></label>
+        <label>Gender (optional)<select name="gender"><option value="">Prefer not to say</option><option>Female</option><option>Male</option></select></label>
+      </div>
+      <p class="error" id="bmiError" role="alert"></p>
+      <button class="btn"><span>Calculate</span></button>
+    </form>
+    <div class="result reveal" aria-live="polite">
+      <div class="ring" id="bmiRing" style="--p:0"><b id="bmiValue">—</b></div>
+      <h3 id="bmiCat">Your result appears here</h3>
+      <p id="bmiGuide">Enter your height and weight to begin.</p>
+      <p class="fine">BMI is only a screening measure. It does not assess muscle, body composition, fitness or health. Adult categories do not apply to under-20s or during pregnancy. Speak to a health professional for advice.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band tint" id="testimonials">
+  <div class="wrap center-head reveal"><h2>From the floor</h2><p>Sample text. Replace with real member feedback.</p></div>
+  <div class="wrap"><div class="carousel" aria-roledescription="carousel"><div class="track" id="track"></div></div><div class="dots" id="dots"></div></div>
+</section>
+
+<section class="shout">
+  <img src="assets/img/cta.jpg" alt="" loading="lazy">
+  <div class="wrap reveal">
+    <h2>Stop waiting.<br>Start lifting.</h2>
+    <button class="btn" data-ask="Free fitness assessment"><span>Book a free session</span></button>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap contact">
+    <form id="contactForm" class="panel reveal" novalidate>
+      <h2>Say <em>hello</em></h2>
+      <div class="fields">
+        <label>Full name<input name="name" autocomplete="name" required minlength="2"></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel" required pattern="[0-9+()\- ]{7,20}"></label>
+        <label>Interested program<select name="program" id="programSelect" required></select></label>
+        <label class="full">Preferred consultation time<select name="time" required><option value="">Choose a time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+        <label class="full">Message<textarea name="message" rows="4" maxlength="800"></textarea></label>
+      </div>
+      <button class="btn"><span>Send enquiry</span></button>
+      <p class="status" id="formStatus" role="status"></p>
+      <p class="fine">Sending opens your email app with the details filled in. Nothing is stored by this page.</p>
+    </form>
+    <div class="info reveal">
+      <address id="address"></address>
+      <table id="hours"></table>
+      <iframe id="map" title="Gym location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p class="wordmark" aria-hidden="true">SkyFit</p>
+  <div class="wrap foot-grid">
+    <div><h3>Explore</h3><a href="#programs">Programs</a><a href="#trainers">Trainers</a><a href="#facilities">Facilities</a><a href="#schedule">Schedule</a></div>
+    <div><h3>Membership</h3><a href="#membership">Plans</a><a href="#bmi">BMI calculator</a><a href="#contact">Contact us</a></div>
+    <div><h3>Follow</h3><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></div>
+    <form id="newsForm" class="news" novalidate><label for="news">Newsletter</label><div><input id="news" type="email" placeholder="Your email" required><button class="btn"><span>Subscribe</span></button></div><p class="status" role="status"></p></form>
+  </div>
+  <div class="wrap legal"><span>© <span id="year"></span> SkyFit Fitness</span><span><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms &amp; conditions</a></span></div>
+</footer>
+
+<a class="whatsapp" id="whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.4-.6 1.6-1.1s.2-1 .1-1.1z"/></svg></a>
+
+<dialog id="modal" aria-labelledby="modalTitle"><button class="close" aria-label="Close">×</button><div id="modalBody"></div></dialog>
+<dialog id="lightbox" aria-label="Image preview"><button class="close" aria-label="Close">×</button><button class="prev" aria-label="Previous image">←</button><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure><button class="next" aria-label="Next image">→</button></dialog>
+
+<noscript><p>Please enable JavaScript to see programs, plans and the schedule.</p></noscript>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
